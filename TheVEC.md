@@ -56,4 +56,4 @@ The budget requested for this project will be used to ensure the sustainability 
 ***
 # Conclusion
 
-TheVEC virtual platform represents a big step towards a more productive and encompassing community for Stellar Ecosystem while delivering the education necessary for sustainability and effectiveness of its user base. Our project has the potential to become one the frontrunner platforms expanding further into virtual experiences and inclusivity. 
+TheVEC virtual platform represents a big step towards a more productive and encompassing community for Stellar Ecosystem while delivering the education necessary for sustainability and effectiveness of its user base. Our project has the potential to become one the frontrunner platforms expanding further into virtual experiences and inclusivity. By creating a comprehensive flow of knowledge and boosting the potential for growth, we believe that our project is a worthy prospect of the Stellar Ecosystem and Stellar Community.
