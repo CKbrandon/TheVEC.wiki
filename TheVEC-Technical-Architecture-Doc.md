@@ -8,11 +8,11 @@ TheVEC Learning Center is a  metaverse experience providing a gamified education
 
 ## Utilities
 
-TheVEC is a virtual experience platform designed by our team using Unity Engine and published on Spatial to facilitate the wide array of activities some of which are mentioned below.
-TheVEC Learning Center is an interactive experience for users to access educational content and courses regarding the Stellar blockchain and Soroban smart contract. This will be in form of layered courses and upon completion the users will be given access to the next level and rewarded a token of participation. After finishing said levels they will be provided with access to interactive seminars and events.
-TheVEC Community Center is a hub for our users to come together and share ideas as well as create project groups.
-TheVEC Support Center is a group of affiliate professionals and freelancers whom will provide technical support for our users in actualising their projects as well as take part in educational programs.
-TheVEC Publication Center is a blockchain based publication service which allows our users to research and publish their articles through our platform.
+* TheVEC is a virtual experience platform designed by our team using Unity Engine and published on Spatial to facilitate the wide array of activities some of which are mentioned below.
+* TheVEC Learning Center is an interactive experience for users to access educational content and courses regarding the Stellar blockchain and Soroban smart contract. This will be in form of layered courses and upon completion the users will be given access to the next level and rewarded a token of participation. After finishing said levels they will be provided with access to interactive seminars and events.
+* TheVEC Community Center is a hub for our users to come together and share ideas as well as create project groups.
+* TheVEC Support Center is a group of affiliate professionals and freelancers whom will provide technical support for our users in actualising their projects as well as take part in educational programs.
+* TheVEC Publication Center is a blockchain based publication service which allows our users to research and publish their articles through our platform.
 
 ## Target Audience
 
